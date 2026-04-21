@@ -1,0 +1,14 @@
+C:\Users\14642\source\repos\PingPong\PingPong\bin\Debug\net8.0\PingPong.exe
+C:\Users\14642\source\repos\PingPong\PingPong\bin\Debug\net8.0\PingPong.deps.json
+C:\Users\14642\source\repos\PingPong\PingPong\bin\Debug\net8.0\PingPong.runtimeconfig.json
+C:\Users\14642\source\repos\PingPong\PingPong\bin\Debug\net8.0\PingPong.dll
+C:\Users\14642\source\repos\PingPong\PingPong\bin\Debug\net8.0\PingPong.pdb
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.AssemblyInfoInputs.cache
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.AssemblyInfo.cs
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.csproj.CoreCompileInputs.cache
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.dll
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\refint\PingPong.dll
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.pdb
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\PingPong.genruntimeconfig.cache
+C:\Users\14642\source\repos\PingPong\PingPong\obj\Debug\net8.0\ref\PingPong.dll
